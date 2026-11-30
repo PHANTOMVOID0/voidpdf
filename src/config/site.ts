@@ -4,7 +4,7 @@ export const siteConfig = {
   url: 'https://voidpdf.app',
   ogImage: '/og.png',
   links: {
-    github: 'https://github.com/PHANTOMVOID0/Pdf-Tool',
+    github: 'https://github.com/PHANTOMVOID0/voidpdf',
   },
   themeColor: '#000000',
 };

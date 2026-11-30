@@ -34,8 +34,10 @@ export default function PNGToPDFTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = 'converted-pngs.pdf';
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('PNG images converted to PDF!');
     } catch (err: any) {
       toast.error('Conversion failed: ' + err.message);

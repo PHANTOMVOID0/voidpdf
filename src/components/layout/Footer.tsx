@@ -1,5 +1,6 @@
 'use client';
 
+import { VoidLogo } from '@/components/brand/VoidLogo';
 import React from 'react';
 import Link from 'next/link';
 import { Shield, Lock, Zap } from 'lucide-react';
@@ -17,9 +18,7 @@ export function Footer({ locale = 'en' }: FooterProps) {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="space-y-3">
             <div className="flex items-center gap-2">
-              <div className="w-6 h-6 rounded bg-gradient-to-br from-purple-500 to-rose-500 flex items-center justify-center">
-                <span className="text-white font-black text-xs">V</span>
-              </div>
+              <VoidLogo size={28} />
               <span className="text-lg font-bold text-white tracking-tight">
                 void<span className="text-purple-400">pdf</span>
               </span>

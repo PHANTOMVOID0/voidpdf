@@ -59,8 +59,10 @@ export default function PageNumbersTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `numbered-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('Page numbers stamped successfully!');
     } catch (err: any) {
       toast.error('Failed to add page numbers: ' + err.message);

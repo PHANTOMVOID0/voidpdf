@@ -716,3 +716,12 @@ html.void-fx-running .void-stage *::after {
 .animate-shockwaveBurst {
   animation: shockwaveBurst 0.68s cubic-bezier(0.12, 0.82, 0.2, 1) forwards;
 }
+
+/* ===== voidpdf animated logo ===== */
+@keyframes void-logo-spin { to { transform: rotate(360deg); } }
+@keyframes void-logo-spin-rev { to { transform: rotate(-360deg); } }
+@keyframes void-logo-pulse { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
+.void-logo { overflow: visible; filter: drop-shadow(0 0 6px rgba(139, 92, 246, .55)); }
+.void-logo-spin { animation: void-logo-spin 5s linear infinite; will-change: transform; }
+.void-logo-spin-rev { animation: void-logo-spin-rev 2.8s linear infinite; will-change: transform; }
+.void-logo-pulse { animation: void-logo-pulse 3s ease-in-out infinite; }

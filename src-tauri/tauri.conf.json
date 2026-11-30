@@ -13,7 +13,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "PDFCraft",
+        "title": "voidpdf",
         "width": 1200,
         "height": 800,
         "minWidth": 800,

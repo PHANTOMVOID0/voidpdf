@@ -36,7 +36,9 @@ export default function PDFToPowerPointTool() {
           const a = document.createElement('a');
           a.href = canvas.toDataURL('image/png');
           a.download = `${file.name}-slide-${i}.png`;
+          document.body.appendChild(a);
           a.click();
+          a.remove();
         }
       }
       toast.success('Slide deck images extracted successfully!');

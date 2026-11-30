@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import '@/app/globals.css';
 import { siteConfig } from '@/config/site';
+import AnimatedFavicon from '@/components/brand/AnimatedFavicon';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -12,9 +13,12 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   icons: {
-    icon: '/favicon.svg',
-    shortcut: '/favicon.svg',
-    apple: '/favicon.svg',
+    icon: [
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+      { url: '/favicon-32.png', sizes: '32x32', type: 'image/png' },
+    ],
+    shortcut: '/favicon-32.png',
+    apple: '/apple-touch-icon.png',
   },
 };
 
@@ -29,6 +33,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`dark ${inter.variable}`} suppressHydrationWarning>
       <body className="min-h-screen bg-transparent text-foreground antialiased overflow-x-hidden selection:bg-purple-500/30 selection:text-purple-200">
+        <AnimatedFavicon />
         {children}
       </body>
     </html>

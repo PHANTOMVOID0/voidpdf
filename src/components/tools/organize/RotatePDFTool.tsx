@@ -48,8 +48,10 @@ export default function RotatePDFTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `rotated-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('Rotated PDF downloaded!');
     } catch (err: any) {
       toast.error('Rotation failed: ' + err.message);

@@ -687,7 +687,7 @@ See https://github.com/adobe-type-tools/cmap-resources
                   <input id="addSignatureFilePicker" type="file"></input>
                 </div>
               </div>
-              <!-- PDFCraft: scan a photographed signature, driven by the pdfcraft_signature_scanner module -->
+              <!-- voidpdf: scan a photographed signature, driven by the pdfcraft_signature_scanner module -->
               <div id="addSignatureScanContainer" role="tabpanel" aria-labelledby="addSignatureScanButton" tabindex="-1" hidden>
                 <div id="addSignatureScanPlaceholder">
                   <span id="addSignatureScanInstructions" data-l10n-id="pdfjs-editor-add-signature-scan-instructions"></span>
@@ -845,7 +845,7 @@ See https://github.com/adobe-type-tools/cmap-resources
         document.addEventListener('mouseup', syncSelectionToClipboard);
         document.addEventListener('touchend', syncSelectionToClipboard);
 
-        // PDFCraft bridge for importing extracted signatures
+        // voidpdf bridge for importing extracted signatures
         window.pdfcraftImportSignature = async function(blob, name) {
           try {
             const file = new File([blob], (name || 'signature') + '.png', { type: 'image/png' });

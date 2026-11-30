@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Sparkles, Layers, Shield, Globe, Cpu } from 'lucide-react';
+import { VoidLogo } from '@/components/brand/VoidLogo';
 import { locales, localeNames, type Locale } from '@/lib/i18n/config';
 
 export interface HeaderProps {
@@ -21,11 +22,7 @@ export function Header({ locale = 'en' }: HeaderProps) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         {/* Brand Logo */}
         <Link href={`/${locale}`} className="flex items-center gap-2 group">
-          <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-purple-500 via-violet-600 to-rose-500 p-0.5 flex items-center justify-center shadow-lg shadow-purple-500/30 group-hover:shadow-purple-500/50 transition-all">
-            <div className="w-full h-full bg-black/80 rounded-[7px] flex items-center justify-center">
-              <span className="text-white font-black text-sm tracking-tighter">V</span>
-            </div>
-          </div>
+          <VoidLogo size={38} />
           <span className="text-xl font-extrabold tracking-tight text-white flex items-center">
             void<span className="text-purple-400">pdf</span>
           </span>

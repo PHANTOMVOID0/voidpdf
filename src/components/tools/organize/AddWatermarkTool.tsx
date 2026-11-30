@@ -44,8 +44,10 @@ export default function AddWatermarkTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `watermarked-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('Watermark stamped onto all pages!');
     } catch (err: any) {
       toast.error('Failed to add watermark: ' + err.message);

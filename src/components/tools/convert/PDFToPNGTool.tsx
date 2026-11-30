@@ -37,7 +37,9 @@ export default function PDFToPNGTool() {
           const a = document.createElement('a');
           a.href = imgUrl;
           a.download = `${file.name}-page-${i}.png`;
+          document.body.appendChild(a);
           a.click();
+          a.remove();
         }
       }
       toast.success(`Converted ${pdf.numPages} pages to PNG images!`);

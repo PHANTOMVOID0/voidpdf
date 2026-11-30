@@ -37,7 +37,9 @@ export default function PDFToJPGTool() {
           const a = document.createElement('a');
           a.href = imgUrl;
           a.download = `${file.name}-page-${i}.jpg`;
+          document.body.appendChild(a);
           a.click();
+          a.remove();
         }
       }
       toast.success(`Converted ${pdf.numPages} pages to JPG images!`);

@@ -36,8 +36,10 @@ export default function FlattenPDFTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `flattened-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('PDF form fields flattened!');
     } catch (err: any) {
       toast.error('Flattening failed: ' + err.message);

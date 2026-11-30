@@ -47,8 +47,10 @@ export default function PosterPDFTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `poster-${gridSize}x${gridSize}-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success(`Poster split into ${gridSize * gridSize} printable sheets!`);
     } catch (err: any) {
       toast.error('Poster split failed: ' + err.message);

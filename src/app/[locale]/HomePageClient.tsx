@@ -119,7 +119,7 @@ export default function HomePageClient({ locale, localizedToolContent }: HomePag
                 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight mb-6 [text-shadow:0_2px_32px_rgba(2,0,10,0.9)]"
               >
                 <span className="text-white">{t('home.hero.title')} </span>
-                <span className="block mt-1 text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-violet-300 to-cyan-400">
+                <span className="block mt-1 text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-violet-300 to-cyan-400 empty:hidden">
                   {t('home.hero.highlight')}
                 </span>
               </h1>

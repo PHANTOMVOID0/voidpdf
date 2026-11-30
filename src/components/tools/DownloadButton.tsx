@@ -82,7 +82,7 @@ export const DownloadButton: React.FC<DownloadButtonProps> = ({
       
       // Cleanup function to revoke URL when component unmounts or file changes
       return () => {
-        setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+        setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       };
     } else {
       setBlobUrl(null);
@@ -138,7 +138,7 @@ export const DownloadButton: React.FC<DownloadButtonProps> = ({
     // Revoke the blob URL after a short delay to ensure download starts
     if (autoRevoke) {
       setTimeout(() => {
-        setTimeout(() => { try { URL.revokeObjectURL(blobUrl); } catch {} }, 60000);
+        setTimeout(() => { try { URL.revokeObjectURL(blobUrl); } catch {} }, 600000);
         setBlobUrl(null);
         
         // Recreate URL for potential re-download

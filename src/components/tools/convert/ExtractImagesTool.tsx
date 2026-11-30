@@ -36,7 +36,9 @@ export default function ExtractImagesTool() {
           const a = document.createElement('a');
           a.href = canvas.toDataURL('image/png');
           a.download = `${file.name}-page-${i}.png`;
+          document.body.appendChild(a);
           a.click();
+          a.remove();
         }
       }
       toast.success('Page images extracted and downloaded!');

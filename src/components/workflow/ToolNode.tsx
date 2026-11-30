@@ -345,7 +345,7 @@ const ToolNode = memo(({ id, data, selected = false, isConnectable = true }: Too
                                 document.body.appendChild(a);
                                 a.click();
                                 document.body.removeChild(a);
-                                setTimeout(() => URL.revokeObjectURL(url), 5000);
+                                setTimeout(() => URL.revokeObjectURL(url), 600000);
                             });
                         }}
                         className="w-full flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 active:scale-98 text-white text-xs font-semibold shadow-sm transition-all"
@@ -375,7 +375,7 @@ const ToolNode = memo(({ id, data, selected = false, isConnectable = true }: Too
                                 const blob = first instanceof Blob ? first : first.blob;
                                 const url = URL.createObjectURL(blob);
                                 window.open(url, '_blank');
-                                setTimeout(() => URL.revokeObjectURL(url), 60000);
+                                setTimeout(() => URL.revokeObjectURL(url), 600000);
                             }
                         }}
                         className="flex items-center gap-1 px-1.5 py-0.5 rounded text-[10px] text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/60 hover:bg-indigo-100 dark:hover:bg-indigo-900/80 transition-colors"

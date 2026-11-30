@@ -33,8 +33,10 @@ export default function ExcelToPDFTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `${file.name.replace(/\.[^/.]+$/, "")}.pdf`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('Spreadsheet converted to PDF!');
     } catch (err: any) {
       toast.error('Conversion failed: ' + err.message);

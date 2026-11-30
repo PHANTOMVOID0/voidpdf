@@ -59,8 +59,10 @@ export default function GrayscalePDFTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `grayscale-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('Converted PDF to Grayscale!');
     } catch (err: any) {
       toast.error('Grayscale conversion failed: ' + err.message);

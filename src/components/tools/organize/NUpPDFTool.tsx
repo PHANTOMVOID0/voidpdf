@@ -75,8 +75,10 @@ export default function NUpPDFTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `${nUp}-up-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success(`${nUp}-Up PDF created successfully!`);
     } catch (err: any) {
       toast.error('N-Up conversion failed: ' + err.message);

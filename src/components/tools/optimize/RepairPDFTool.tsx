@@ -33,8 +33,10 @@ export default function RepairPDFTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `repaired-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('PDF rebuilt successfully!');
     } catch (err: any) {
       toast.error('Repair failed: ' + err.message);

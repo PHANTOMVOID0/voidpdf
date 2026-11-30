@@ -14,12 +14,12 @@ export const dynamic = 'force-static';
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: siteConfig.name,
-    short_name: 'VOID PDF',
+    short_name: 'voidpdf',
     description: siteConfig.description,
     start_url: '/',
     display: 'standalone',
-    background_color: '#ffffff',
-    theme_color: '#3b82f6',
+    background_color: '#05030d',
+    theme_color: '#6d28d9',
     orientation: 'portrait-primary',
     categories: ['productivity', 'utilities'],
     icons: [

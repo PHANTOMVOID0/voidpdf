@@ -35,8 +35,10 @@ export default function PDFToPDFA() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `pdfa-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('Archival PDF generated successfully!');
     } catch (err: any) {
       toast.error('PDF/A conversion failed: ' + err.message);

@@ -48,8 +48,10 @@ export default function DeletePagesTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `cleaned-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success(`Saved PDF without deleted pages!`);
     } catch (err: any) {
       toast.error('Failed to delete pages: ' + err.message);

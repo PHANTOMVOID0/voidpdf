@@ -47,8 +47,10 @@ export default function QRCodePDFTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `qr-stamped-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('QR Code embedded onto PDF!');
     } catch (err: any) {
       toast.error('Failed to embed QR code: ' + err.message);

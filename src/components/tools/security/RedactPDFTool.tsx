@@ -40,8 +40,10 @@ export default function RedactPDFTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `redacted-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('Blackout bar applied!');
     } catch (err: any) {
       toast.error('Redaction failed: ' + err.message);

@@ -37,8 +37,10 @@ export default function PDFToExcelTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `${file.name.replace(/\.[^/.]+$/, "")}.csv`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('Extracted table data to CSV/Excel format!');
     } catch (err: any) {
       toast.error('Excel extraction failed: ' + err.message);

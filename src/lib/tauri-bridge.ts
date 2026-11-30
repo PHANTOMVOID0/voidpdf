@@ -227,7 +227,7 @@ export async function saveBlobFile(
   document.body.removeChild(a);
   setTimeout(() => {
     URL.revokeObjectURL(url);
-  }, 1000);
+  }, 600000);
   return true;
 }
 

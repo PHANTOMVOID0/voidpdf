@@ -528,7 +528,7 @@ pdfjs-editor-add-signature-draw-button = Dibujar
     .title = Dibujar
 pdfjs-editor-add-signature-image-button = Imagen
     .title = Imagen
-# PDFCraft: Scan is a verb (you can scan a photo of your signature)
+# voidpdf: Scan is a verb (you can scan a photo of your signature)
 pdfjs-editor-add-signature-scan-button = Escanear
     .title = Escanear una foto de tu firma
 
@@ -550,7 +550,7 @@ pdfjs-editor-add-signature-image-browse-link =
        *[other] O seleccione archivos de imágenes
     }
 
-## PDFCraft: Scan tab panel
+## voidpdf: Scan tab panel
 
 pdfjs-editor-add-signature-scan-instructions = Firma en una hoja de papel blanco, hazle una foto y súbela aquí.
 pdfjs-editor-add-signature-scan-tip = Para obtener el mejor resultado, usa el flash de la cámara o una luz intensa y uniforme, y sujeta la cámara recta sobre el papel.

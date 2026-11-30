@@ -46,8 +46,10 @@ export default function ReorderPagesTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `reordered-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('Reordered PDF saved!');
     } catch (err: any) {
       toast.error('Reordering failed: ' + err.message);

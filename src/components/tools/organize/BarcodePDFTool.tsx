@@ -54,8 +54,10 @@ export default function BarcodePDFTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `barcoded-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('Barcode stamped successfully!');
     } catch (err: any) {
       toast.error('Failed to stamp barcode: ' + err.message);

@@ -43,8 +43,10 @@ export default function PDFMetadataTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `meta-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('Metadata saved successfully!');
     } catch (err: any) {
       toast.error('Failed to save metadata: ' + err.message);

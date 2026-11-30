@@ -73,8 +73,10 @@ export default function EditPDFTool() {
       const a = document.createElement('a');
       a.href = url;
       a.download = `edited-${file.name}`;
+      document.body.appendChild(a);
       a.click();
-      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 60000);
+      a.remove();
+      setTimeout(() => { try { URL.revokeObjectURL(url); } catch {} }, 600000);
       toast.success('Edited PDF exported successfully!');
     } catch (err: any) {
       toast.error('Failed to edit PDF: ' + err.message);
