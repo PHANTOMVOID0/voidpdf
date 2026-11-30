@@ -59,6 +59,10 @@ export function CosmicPortalProvider({ children }: { children: React.ReactNode }
 
       const href = anchor.getAttribute("href");
       if (!href || href.startsWith("#") || href.startsWith("mailto:") || href.startsWith("http")) return;
+      // Downloads / blob: / data: links must never be hijacked into a router navigation
+      // (that sent the whole tab to blob:https://... and broke saving the file).
+      if (anchor.hasAttribute("download") || /^(blob:|data:|javascript:|tel:)/i.test(href)) return;
+      if (anchor.target && anchor.target !== "_self") return;
       if (href === pathname) return;
 
       const isTargetTool = href.includes("/tools");
