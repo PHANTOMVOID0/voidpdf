@@ -3620,9 +3620,9 @@ function download(blobUrl, filename) {
     throw new Error('DownloadManager: "a.click()" is not supported.');
   }
   a.href = blobUrl;
-  a.target = "_parent";
+  a.removeAttribute("target"); // voidpdf: never navigate the page, always save
   if ("download" in a) {
-    a.download = filename;
+    a.download = filename && !/^[0-9a-f-]{32,}$/i.test(filename) ? filename : "voidpdf-document.pdf";
   }
   (document.body || document.documentElement).append(a);
   a.click();

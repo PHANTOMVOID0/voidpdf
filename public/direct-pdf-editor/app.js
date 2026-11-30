@@ -9445,10 +9445,14 @@ async function saveFile() {
   }
   const blob = new Blob([bytes], { type: 'application/pdf' });
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = state.fileName;
+  const saveUrl = URL.createObjectURL(blob);
+  a.href = saveUrl;
+  a.download = state.fileName || 'edited-document.pdf';
+  a.style.display = 'none';
+  document.body.appendChild(a);
   a.click();
-  setTimeout(() => { try { URL.revokeObjectURL(a.href); } catch {} }, 60000);
+  a.remove();
+  setTimeout(() => { try { URL.revokeObjectURL(saveUrl); } catch {} }, 600000);
   state.dirty = false;
   const savedKb = (bytes.length / 1024) | 0;
   if (onSaved) onSaved(savedKb, state.fileName);

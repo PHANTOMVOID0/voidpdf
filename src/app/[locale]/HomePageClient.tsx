@@ -106,7 +106,7 @@ export default function HomePageClient({ locale, localizedToolContent }: HomePag
           <div className="container mx-auto px-4 relative z-10 pointer-events-none">
             <div className="max-w-4xl mx-auto text-center flex flex-col items-center">
               {/* Event Horizon Badge */}
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 mb-6 rounded-full bg-zinc-950/80 border border-purple-500/40 shadow-[0_0_20px_rgba(168,85,247,0.25)] backdrop-blur-xl pointer-events-auto hover:border-purple-400 transition-all">
+              <div className="inline-flex max-w-full items-center gap-2 px-4 py-1.5 mb-6 rounded-full bg-zinc-950/80 border border-purple-500/40 shadow-[0_0_20px_rgba(168,85,247,0.25)] backdrop-blur-xl pointer-events-auto hover:border-purple-400 transition-all">
                 <Sparkles className="h-4 w-4 text-purple-400 animate-pulse" aria-hidden="true" />
                 <span className="text-xs font-mono font-medium tracking-wider uppercase text-purple-300">
                   VOID PDF • ZERO-TRACE WASM ENGINE

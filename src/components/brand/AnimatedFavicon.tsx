@@ -45,10 +45,6 @@ export default function AnimatedFavicon() {
 
     const draw = (t: number) => {
       ctx.clearRect(0, 0, 64, 64);
-      ctx.fillStyle = '#05030d';
-      ctx.beginPath();
-      (ctx as any).roundRect ? (ctx as any).roundRect(0, 0, 64, 64, 14) : ctx.rect(0, 0, 64, 64);
-      ctx.fill();
       const halo = ctx.createRadialGradient(32, 32, 0, 32, 32, 30);
       halo.addColorStop(0, '#000'); halo.addColorStop(0.46, '#000');
       halo.addColorStop(0.62, 'rgba(109,40,217,.85)'); halo.addColorStop(1, 'rgba(109,40,217,0)');

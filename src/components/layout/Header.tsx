@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Sparkles, Layers, Shield, Globe, Cpu } from 'lucide-react';
+import { Sparkles, Layers, Shield, Globe, Cpu, Menu, X } from 'lucide-react';
 import { VoidLogo } from '@/components/brand/VoidLogo';
 import { locales, localeNames, type Locale } from '@/lib/i18n/config';
 
@@ -16,6 +16,13 @@ export interface HeaderProps {
 export function Header({ locale = 'en' }: HeaderProps) {
   const pathname = usePathname();
   const [langOpen, setLangOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const navItems = [
+    { href: `/${locale}/tools`, label: 'Tools', icon: <Layers className="w-4 h-4 text-purple-400" /> },
+    { href: `/${locale}/studio`, label: 'Studio', icon: <Sparkles className="w-4 h-4 text-rose-400" /> },
+    { href: `/${locale}/about`, label: 'About', icon: null },
+    { href: `/${locale}/faq`, label: 'FAQ', icon: null },
+  ];
 
   return (
     <header className="sticky top-0 z-50 w-full backdrop-blur-xl bg-black/40 border-b border-white/10">
@@ -77,7 +84,7 @@ export function Header({ locale = 'en' }: HeaderProps) {
             </button>
 
             {langOpen && (
-              <div className="absolute right-0 mt-2 w-48 max-h-64 overflow-y-auto py-1 rounded-xl bg-zinc-900/95 border border-white/10 shadow-2xl backdrop-blur-xl z-50">
+              <div className="absolute right-0 mt-2 w-48 max-w-[calc(100vw-2rem)] max-h-64 overflow-y-auto py-1 rounded-xl bg-zinc-900/95 border border-white/10 shadow-2xl backdrop-blur-xl z-50">
                 {locales.map((l) => (
                   <Link
                     key={l}
@@ -96,8 +103,44 @@ export function Header({ locale = 'en' }: HeaderProps) {
               </div>
             )}
           </div>
+
+          {/* Mobile menu toggle */}
+          <button
+            type="button"
+            onClick={() => { setMenuOpen((v) => !v); setLangOpen(false); }}
+            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-nav"
+            className="md:hidden p-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-zinc-300 hover:text-white transition-all"
+          >
+            {menuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+          </button>
         </div>
       </div>
+
+      {/* Mobile navigation panel */}
+      {menuOpen && (
+        <nav
+          id="mobile-nav"
+          className="md:hidden absolute top-full inset-x-0 border-b border-white/10 bg-black/90 backdrop-blur-xl px-4 py-3 flex flex-col gap-1 max-h-[calc(100svh-4rem)] overflow-y-auto"
+        >
+          {navItems.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              onClick={() => setMenuOpen(false)}
+              className="flex items-center gap-2 px-3 py-3 rounded-xl text-base font-medium text-zinc-200 hover:text-white hover:bg-white/5 transition-colors"
+            >
+              {item.icon}
+              {item.label}
+            </Link>
+          ))}
+          <div className="flex items-center gap-1.5 px-3 pt-2 text-xs font-medium text-emerald-400">
+            <Shield className="w-3.5 h-3.5" />
+            <span>100% In-Browser</span>
+          </div>
+        </nav>
+      )}
     </header>
   );
 }
