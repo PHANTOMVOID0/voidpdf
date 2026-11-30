@@ -1,0 +1,372 @@
+/* Cosmic background sits behind the page content. */
+:global(html.voidpdf-cosmic-active) {
+  background-color: #05030b !important;
+}
+
+:global(body.voidpdf-cosmic-active) {
+  background-color: #05030b !important;
+  isolation: isolate;
+}
+
+:global(.voidpdf-cosmic-content) {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  background-color: transparent;
+}
+
+/* Remove opaque page-shell fills on the Home and Studio roots, not on cards. */
+:global(body.voidpdf-cosmic-active .voidpdf-cosmic-content > main),
+:global(body.voidpdf-cosmic-active .voidpdf-cosmic-content main),
+:global(body.voidpdf-cosmic-active .voidpdf-cosmic-content > div:first-child),
+:global(body.voidpdf-cosmic-active .voidpdf-cosmic-content [class*="min-h-screen"]),
+:global(body.voidpdf-cosmic-active .voidpdf-cosmic-content [class*="h-screen"]) {
+  background-color: transparent !important;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 75% 47%, rgba(87, 43, 151, 0.1), transparent 32%),
+    radial-gradient(ellipse at 15% 82%, rgba(23, 93, 143, 0.08), transparent 30%),
+    #05030b;
+}
+
+.backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 74% 48%, transparent 5%, rgba(3, 2, 9, 0.06) 55%),
+    linear-gradient(180deg, rgba(3, 2, 10, 0.12), transparent 30%, rgba(3, 2, 10, 0.26));
+}
+
+.nebula {
+  position: absolute;
+  inset: -18%;
+  opacity: 0.88;
+  filter: blur(32px);
+  background:
+    radial-gradient(ellipse at 72% 44%, rgba(120, 64, 195, 0.16), transparent 30%),
+    radial-gradient(ellipse at 17% 78%, rgba(40, 117, 170, 0.12), transparent 28%),
+    radial-gradient(ellipse at 48% 13%, rgba(140, 48, 119, 0.07), transparent 24%);
+  animation: nebulaDrift 30s ease-in-out infinite alternate;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0.94;
+}
+
+/* Studio upload area: slow ambient shimmer and a brighter hover state. */
+:global(body.voidpdf-cosmic-studio [class*="border-dashed"]) {
+  border-color: rgba(163, 132, 255, 0.42) !important;
+  background-color: rgba(9, 8, 22, 0.58) !important;
+  background-image:
+    linear-gradient(
+      115deg,
+      rgba(117, 76, 210, 0.09),
+      transparent 42%,
+      rgba(35, 174, 218, 0.055),
+      transparent 76%
+    );
+  background-size: 220% 220%;
+  animation: studioShimmer 9s ease-in-out infinite;
+  box-shadow:
+    inset 0 0 38px rgba(113, 76, 211, 0.075),
+    0 0 30px rgba(106, 69, 201, 0.1);
+  transition:
+    border-color 220ms ease,
+    box-shadow 220ms ease,
+    transform 220ms ease;
+}
+
+:global(body.voidpdf-cosmic-studio [class*="border-dashed"]:hover) {
+  border-color: rgba(185, 157, 255, 0.78) !important;
+  box-shadow:
+    inset 0 0 42px rgba(113, 76, 211, 0.13),
+    0 0 38px rgba(132, 83, 242, 0.19);
+  transform: translateY(-2px);
+}
+
+:global(body.voidpdf-cosmic-studio button:not(:disabled)) {
+  transition:
+    transform 180ms ease,
+    filter 180ms ease,
+    box-shadow 180ms ease;
+}
+
+:global(body.voidpdf-cosmic-studio button:not(:disabled):hover) {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+/* Black-hole route transition. */
+.transitionOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  overflow: hidden;
+  pointer-events: auto;
+  isolation: isolate;
+  background:
+    radial-gradient(circle at center, rgba(4, 2, 12, 0.54), rgba(2, 1, 8, 0.97) 76%);
+}
+
+.transitionOverlay::before {
+  content: "";
+  position: absolute;
+  inset: -55%;
+  opacity: 0.2;
+  background: repeating-conic-gradient(
+    from 0deg,
+    transparent 0deg 5deg,
+    rgba(192, 160, 255, 0.52) 5.1deg 5.24deg,
+    transparent 5.35deg 16deg
+  );
+  mask-image: radial-gradient(circle, transparent 0 8%, black 32% 100%);
+  animation: warpSpin 1.25s linear infinite;
+}
+
+.transitionOverlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, transparent 4%, rgba(1, 0, 6, 0.48) 100%);
+}
+
+.sucking {
+  animation: veilClose 620ms cubic-bezier(0.7, 0, 0.2, 1) both;
+}
+
+.release {
+  animation: veilOpen 820ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+}
+
+.vortex {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(145vmax, 1600px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translate3d(-50%, -50%, 0) scale(0.018);
+  background:
+    radial-gradient(
+      circle,
+      #010107 0 34%,
+      rgba(2, 1, 8, 0.99) 34.3% 38%,
+      rgba(172, 125, 255, 0.98) 38.3% 38.65%,
+      rgba(92, 56, 161, 0.72) 39% 40.4%,
+      transparent 41% 45%,
+      rgba(202, 158, 255, 0.43) 45.4% 45.75%,
+      transparent 46.2% 51%
+    ),
+    radial-gradient(circle, rgba(110, 56, 202, 0.22), transparent 67%);
+  filter: saturate(1.3);
+  box-shadow: 0 0 100px rgba(151, 94, 255, 0.25);
+}
+
+.vortex::before {
+  content: "";
+  position: absolute;
+  inset: 25%;
+  border: 2px solid transparent;
+  border-top-color: rgba(222, 195, 255, 0.94);
+  border-right-color: rgba(117, 221, 255, 0.65);
+  border-radius: 50%;
+  filter: drop-shadow(0 0 16px rgba(175, 126, 255, 0.9));
+  animation: ringSpin 1.6s linear infinite;
+}
+
+.vortex::after {
+  content: "";
+  position: absolute;
+  inset: 31%;
+  border: 1px solid rgba(195, 152, 255, 0.36);
+  border-left-color: rgba(102, 211, 255, 0.7);
+  border-radius: 50%;
+  animation: ringSpinReverse 2.4s linear infinite;
+}
+
+.sucking .vortex {
+  animation: vortexSuck 620ms cubic-bezier(0.62, 0, 0.14, 1) both;
+}
+
+.release .vortex {
+  animation: vortexRelease 820ms cubic-bezier(0.2, 0.75, 0.2, 1) both;
+}
+
+.lightning {
+  position: absolute;
+  inset: -4%;
+  width: 108%;
+  height: 108%;
+  overflow: visible;
+  opacity: 0.76;
+  mix-blend-mode: screen;
+  filter: drop-shadow(0 0 8px rgba(175, 112, 255, 0.9));
+}
+
+.lightning path {
+  fill: none;
+  stroke: rgba(226, 208, 255, 0.9);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 2200;
+  stroke-dashoffset: 2200;
+}
+
+.sucking .lightning path {
+  animation: lightningFlash 590ms ease-out both;
+}
+
+.release .lightning path {
+  animation: lightningFade 280ms ease-out both;
+}
+
+@keyframes nebulaDrift {
+  0% {
+    transform: translate3d(-1.2%, -0.5%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0.7%, 0.8%, 0) scale(1.035);
+  }
+  100% {
+    transform: translate3d(1.3%, -0.6%, 0) scale(1.06);
+  }
+}
+
+@keyframes studioShimmer {
+  0% {
+    background-position: 0% 48%;
+  }
+  50% {
+    background-position: 100% 52%;
+  }
+  100% {
+    background-position: 0% 48%;
+  }
+}
+
+@keyframes warpSpin {
+  to {
+    transform: rotate(360deg) scale(1.08);
+  }
+}
+
+@keyframes ringSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ringSpinReverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes veilClose {
+  0% {
+    opacity: 0;
+  }
+  22% {
+    opacity: 0.68;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes veilOpen {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes vortexSuck {
+  0% {
+    transform: translate3d(-50%, -50%, 0) scale(0.018);
+  }
+  42% {
+    transform: translate3d(-50%, -50%, 0) scale(0.16);
+  }
+  100% {
+    transform: translate3d(-50%, -50%, 0) scale(1.52);
+  }
+}
+
+@keyframes vortexRelease {
+  0% {
+    transform: translate3d(-50%, -50%, 0) scale(1.52);
+  }
+  100% {
+    transform: translate3d(-50%, -50%, 0) scale(0.018);
+  }
+}
+
+@keyframes lightningFlash {
+  0% {
+    stroke-dashoffset: 2200;
+    opacity: 0;
+  }
+  36% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  70% {
+    stroke-dashoffset: 0;
+    opacity: 0.8;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes lightningFade {
+  0% {
+    stroke-dashoffset: 0;
+    opacity: 0.8;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .canvas {
+    opacity: 0.72;
+  }
+
+  .nebula {
+    opacity: 0.68;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nebula,
+  .vortex::before,
+  .vortex::after,
+  .transitionOverlay::before {
+    animation-duration: 1ms !important;
+  }
+
+  :global(body.voidpdf-cosmic-studio button:not(:disabled)) {
+    transition: none !important;
+  }
+}

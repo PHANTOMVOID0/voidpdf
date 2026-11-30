@@ -1,0 +1,114 @@
+ ⚠ Specified "headers" will not automatically work with "output: export". See more info here: https://nextjs.org/docs/messages/export-no-custom-routes
+   ▲ Next.js 15.5.29
+
+   Creating an optimized production build ...
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Parsing of D:\voterdb\pdfcraft-main\node_modules\@eloqnt\messages\dist\format-DTerskjh.mjs for build dependencies failed at 'import(n(a).href)'.
+<w> Build dependencies behind this expression are ignored and might cause incorrect cache invalidation.
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Parsing of D:\voterdb\pdfcraft-main\node_modules\@eloqnt\messages\dist\format-DTerskjh.mjs for build dependencies failed at 'import(n(a).href)'.
+<w> Build dependencies behind this expression are ignored and might cause incorrect cache invalidation.
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Parsing of D:\voterdb\pdfcraft-main\node_modules\@eloqnt\messages\dist\format-DTerskjh.mjs for build dependencies failed at 'import(n(a).href)'.
+<w> Build dependencies behind this expression are ignored and might cause incorrect cache invalidation.
+ ✓ Compiled successfully in 54s
+   Skipping validation of types
+   Skipping linting
+   Collecting page data ...
+   Generating static pages (0/2927) ...
+   Generating static pages (731/2927) 
+   Generating static pages (1463/2927) 
+   Generating static pages (2195/2927) 
+ ✓ Generating static pages (2927/2927)
+   Finalizing page optimization ...
+   Collecting build traces ...
+ ⚠ rewrites, redirects, and headers are not applied when exporting your application, detected (headers). See more info here: https://nextjs.org/docs/messages/export-no-custom-routes
+   Exporting (0/2) ...
+ ✓ Exporting (2/2)
+
+Route (app)                                   Size  First Load JS
+┌ ○ /                                        844 B         105 kB
+├ ○ /_not-found                               1 kB         105 kB
+├ ● /[locale]                              9.94 kB         137 kB
+├   ├ /en
+├   ├ /bn
+├   ├ /es
+├   └ [+17 more paths]
+├ ● /[locale]/about                        3.13 kB         130 kB
+├   ├ /en/about
+├   ├ /bn/about
+├   ├ /es/about
+├   └ [+17 more paths]
+├ ● /[locale]/contact                      3.79 kB         124 kB
+├   ├ /en/contact
+├   ├ /bn/contact
+├   ├ /es/contact
+├   └ [+17 more paths]
+├ ● /[locale]/faq                           3.1 kB         123 kB
+├   ├ /en/faq
+├   ├ /bn/faq
+├   ├ /es/faq
+├   └ [+17 more paths]
+├ ● /[locale]/privacy                       4.3 kB         121 kB
+├   ├ /en/privacy
+├   ├ /bn/privacy
+├   ├ /es/privacy
+├   └ [+17 more paths]
+├ ● /[locale]/studio                       2.04 kB         110 kB
+├   ├ /en/studio
+├   ├ /bn/studio
+├   ├ /es/studio
+├   └ [+17 more paths]
+├ ● /[locale]/tools                        5.81 kB         121 kB
+├   ├ /en/tools
+├   ├ /bn/tools
+├   ├ /es/tools
+├   └ [+17 more paths]
+├ ● /[locale]/tools/[tool]                  981 kB        1.11 MB
+├   ├ /en/tools/pdf-multi-tool
+├   ├ /en/tools/merge-pdf
+├   ├ /en/tools/split-pdf
+├   └ [+2637 more paths]
+├ ● /[locale]/tools/category/[category]    5.56 kB         133 kB
+├   ├ /en/tools/category/edit-annotate
+├   ├ /en/tools/category/convert-to-pdf
+├   ├ /en/tools/category/convert-from-pdf
+├   └ [+117 more paths]
+├ ● /[locale]/workflow                     2.77 kB         123 kB
+├   ├ /en/workflow
+├   ├ /bn/workflow
+├   ├ /es/workflow
+├   └ [+17 more paths]
+├ ○ /manifest.webmanifest                    135 B         104 kB
+├ ○ /robots.txt                              135 B         104 kB
+└ ○ /sitemap.xml                             135 B         104 kB
++ First Load JS shared by all               104 kB
+  ├ chunks/1255-8d1173b4d3f53ea3.js        46.3 kB
+  ├ chunks/4bd1b696-100b9d70ed4e49c1.js    54.2 kB
+  └ other shared chunks (total)            3.25 kB
+
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+[postbuild] Decompressing 2 WASM .gz file(s)...
+[postbuild]   soffice.data.bin already exists (95.1MB), skipping.
+[postbuild]   soffice.wasm.bin already exists (140.6MB), skipping.
+[postbuild] WASM decompression complete.
+[chunking] Scanning D:\voterdb\pdfcraft-main\out for assets > 24MB...
+[chunking] Splitting D:\voterdb\pdfcraft-main\out\libreoffice-wasm\soffice.data.bin (95.1MB)...
+[chunking]   → Created 5 chunks for D:\voterdb\pdfcraft-main\out\libreoffice-wasm\soffice.data.bin.
+[chunking] Splitting D:\voterdb\pdfcraft-main\out\libreoffice-wasm\soffice.data.bin.gz (27.3MB)...
+[chunking]   → Created 2 chunks for D:\voterdb\pdfcraft-main\out\libreoffice-wasm\soffice.data.bin.gz.
+[chunking] Splitting D:\voterdb\pdfcraft-main\out\libreoffice-wasm\soffice.wasm.bin (140.6MB)...
+[chunking]   → Created 8 chunks for D:\voterdb\pdfcraft-main\out\libreoffice-wasm\soffice.wasm.bin.
+[chunking] Splitting D:\voterdb\pdfcraft-main\out\libreoffice-wasm\soffice.wasm.bin.gz (46.5MB)...
+[chunking]   → Created 3 chunks for D:\voterdb\pdfcraft-main\out\libreoffice-wasm\soffice.wasm.bin.gz.
+[chunking] Completed successfully.
+[ensure-pdfjs-js] out/pdf.mjs -> pdf.js
+[ensure-pdfjs-js] out/pdf.sandbox.mjs -> pdf.sandbox.js
+[ensure-pdfjs-js] out/pdf.worker.mjs -> pdf.worker.js
+[ensure-pdfjs-js] out/pdfcraft_signature_scanner.mjs -> pdfcraft_signature_scanner.js
+[ensure-pdfjs-js] out/pdf_viewer.mjs -> pdf_viewer.js
+[ensure-pdfjs-js] out/viewer.mjs -> viewer.js
+[ensure-pdfjs-js] out/pdf.worker.min.mjs -> pdf.worker.min.js
+[ensure-pdfjs-js] Synced fallback /web/ resource directories in out
+[ensure-pdfjs-js] Copied .htaccess to out/
+[ensure-pdfjs-js] Done.

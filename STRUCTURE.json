@@ -1,0 +1,1772 @@
+{
+  "appRoutes": [
+    {
+      "type": "file",
+      "path": "src\\app\\global-error.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\layout.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\page.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\about\\AboutPageClient.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\about\\page.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\contact\\ContactPageClient.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\contact\\page.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\error.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\faq\\FAQPageClient.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\faq\\page.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\HomePageClient.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\layout.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\not-found.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\page.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\privacy\\page.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\privacy\\PrivacyPageClient.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\studio\\page.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\studio\\StudioPageClient.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\tools\\page.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\tools\\ToolsPageClient.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\tools\\[tool]\\page.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\workflow\\page.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\workflow\\WorkflowPageClient.tsx"
+    }
+  ],
+  "toolConfigs": [
+    {
+      "type": "dir",
+      "path": "src\\app\\[locale]\\tools"
+    },
+    {
+      "type": "dir",
+      "path": "src\\app\\[locale]\\tools\\category"
+    },
+    {
+      "type": "dir",
+      "path": "src\\app\\[locale]\\tools\\category\\[category]"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\tools\\page.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\tools\\ToolsPageClient.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\app\\[locale]\\tools\\[tool]"
+    },
+    {
+      "type": "file",
+      "path": "src\\app\\[locale]\\tools\\[tool]\\page.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\studio\\StudioToolDrawer.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\studio\\tool-options"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\studio\\tool-options\\EditAnnotateToolOptions.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\studio\\tool-options\\ExportToolOptions.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\studio\\tool-options\\ImportAppendToolOptions.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\studio\\tool-options\\OptimizeRepairToolOptions.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\studio\\tool-options\\OrganizeToolOptions.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\studio\\tool-options\\SecurityToolOptions.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\add-attachments"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\add-attachments\\AddAttachmentsTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\add-attachments\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\add-blank-page"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\add-blank-page\\AddBlankPageTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\add-blank-page\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\ai-pdf-reflower"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\ai-pdf-reflower\\AIPDFReflowerTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\alternate-merge"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\alternate-merge\\AlternateMergeTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\alternate-merge\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\annotation-exporter"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\annotation-exporter\\AnnotationExporterTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\background-color"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\background-color\\BackgroundColorTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\background-color\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\batch-barcode-injector"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\batch-barcode-injector\\BatchBarcodeInjectorTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\batch-watermark-remover"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\batch-watermark-remover\\BatchWatermarkRemoverTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\booklet-folding-simulator"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\booklet-folding-simulator\\BookletFoldingSimulatorTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\bookmark"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\bookmark\\BookmarkTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\bookmark\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\bookmarks-auto-generator"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\bookmarks-auto-generator\\BookmarksAutoGeneratorTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\cbz-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\cbz-to-pdf\\CBZToPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\cbz-to-pdf\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\cert-cryptor"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\cert-cryptor\\CertCryptorTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\change-permissions"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\change-permissions\\ChangePermissionsTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\change-permissions\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\citation-linker"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\citation-linker\\CitationLinkerTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\combine-single-page"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\combine-single-page\\CombineSinglePageTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\combine-single-page\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\compare-pdfs"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\compare-pdfs\\ComparePDFsTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\compare-pdfs\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\compress"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\compress\\CompressPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\compress\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\crop"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\crop\\CropPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\crop\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\dead-link-debugger"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\dead-link-debugger\\DeadLinkDebuggerTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\decrypt"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\decrypt\\DecryptPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\decrypt\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\deep-sanitize"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\deep-sanitize\\DeepSanitizeTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\delete"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\delete\\DeletePagesTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\delete\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\deskew"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\deskew\\DeskewPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\deskew\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\digital-sign"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\digital-sign\\DigitalSignPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\digital-sign\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\digital-sign\\RemoteSigningPanel.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\divide"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\divide\\DividePagesTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\divide\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\djvu-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\djvu-to-pdf\\DJVUToPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\djvu-to-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\DownloadButton.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\edit-attachments"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\edit-attachments\\EditAttachmentsTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\edit-attachments\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\edit-metadata"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\edit-metadata\\EditMetadataTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\edit-metadata\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\edit-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\edit-pdf\\EditPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\edit-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\edit-pdf\\LegacyAnnotatorTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\eink-optimizer"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\eink-optimizer\\EinkOptimizerTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\email-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\email-to-pdf\\EmailToPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\email-to-pdf\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\encrypt"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\encrypt\\EncryptPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\encrypt\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\epub-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\epub-to-pdf\\EPUBToPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\epub-to-pdf\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\excel-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\excel-to-pdf\\ExcelToPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\excel-to-pdf\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\extract"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\extract\\ExtractPagesTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\extract\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\extract-attachments"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\extract-attachments\\ExtractAttachmentsTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\extract-attachments\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\extract-images"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\extract-images\\ExtractImagesTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\extract-images\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\extract-tables"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\extract-tables\\ExtractTablesTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\extract-tables\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\FavoriteToolsSection.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\fb2-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\fb2-to-pdf\\FB2ToPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\fb2-to-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\FilePreview.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\FileUploader.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\find-and-redact"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\find-and-redact\\FindAndRedactTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\find-and-redact\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\fix-page-size"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\fix-page-size\\FixPageSizeTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\fix-page-size\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\flatten"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\flatten\\FlattenPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\flatten\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\font-to-outline"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\font-to-outline\\FontToOutlineTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\font-to-outline\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\form-creator"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\form-creator\\FormCreatorTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\form-creator\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\form-filler"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\form-filler\\FormFillerTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\form-filler\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\form-logic-designer"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\form-logic-designer\\FormLogicDesignerTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\global-invoice-parser"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\global-invoice-parser\\GlobalInvoiceParserTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\grid-combine"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\grid-combine\\GridCombineTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\grid-combine\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\handwriting-ink-contrast-booster"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\handwriting-ink-contrast-booster\\HandwritingInkContrastBoosterTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\header-footer"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\header-footer\\HeaderFooterTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\header-footer\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\image-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\image-to-pdf\\ImageToPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\image-to-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\index.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\interactive-toc-generator"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\interactive-toc-generator\\InteractiveTocGeneratorTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\invert-colors"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\invert-colors\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\invert-colors\\InvertColorsTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\json-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\json-to-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\json-to-pdf\\JSONToPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\linearize"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\linearize\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\linearize\\LinearizePDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\markdown-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\markdown-to-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\markdown-to-pdf\\MarkdownToPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\merge"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\merge\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\merge\\MergePDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\mobi-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\mobi-to-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\mobi-to-pdf\\MOBIToPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\n-up"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\n-up\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\n-up\\NUpPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\ocg-manager"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\ocg-manager\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\ocg-manager\\OCGManagerTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\ocr"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\ocr\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\ocr\\OCRPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\organize"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\organize\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\organize\\OrganizePDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\overlay"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\overlay\\OverlayPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\page-dimensions"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\page-dimensions\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\page-dimensions\\PageDimensionsTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\page-labels"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\page-labels\\AddPageLabelsTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\page-numbers"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\page-numbers\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\page-numbers\\PageNumbersTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\passport-id-composer"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\passport-id-composer\\PassportIdComposerTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-booklet"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-booklet\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-booklet\\PDFBookletTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-deskew-aligner"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-deskew-aligner\\PdfDeskewAlignerTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-lossless-slicer"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-lossless-slicer\\PdfLosslessSlicerTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-multi-tool"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-multi-tool\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-multi-tool\\PDFMultiTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-page-resizer-uniform"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-page-resizer-uniform\\PdfPageResizerUniformTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-reader"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-reader\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-reader\\PDFReaderTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-scratchpad-canvas"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-scratchpad-canvas\\PdfScratchpadCanvasTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-signature-anchor-helper"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-signature-anchor-helper\\PdfSignatureAnchorHelperTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-spine-bookbinder"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-spine-bookbinder\\PdfSpineBookbinderTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-cbz"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-cbz\\PDFToCBZTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-docx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-docx\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-docx\\PDFToDocxTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-excel"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-excel\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-excel\\PDFToExcelTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-greyscale"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-greyscale\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-greyscale\\PDFToGreyscaleTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-image"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-image\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-image\\PDFToImageTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-json"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-json\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-json\\PDFToJSONTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-markdown"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-markdown\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-markdown\\PDFToMarkdownTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-pdfa"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-pdfa\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-pdfa\\PDFToPDFATool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-pptx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-pptx\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-pptx\\PDFToPptxTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-slide"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-slide\\PDFToSlideTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-svg"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-svg\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-svg\\PDFToSVGTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-tiff"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-tiff\\PDFToTIFFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-to-zip"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-zip\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-to-zip\\PDFsToZipTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pdf-two-column-reflower"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pdf-two-column-reflower\\PdfTwoColumnReflowerTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\photo-tiling-prepress"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\photo-tiling-prepress\\PhotoTilingPrepressTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\posterize"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\posterize\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\posterize\\PosterizePDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\pptx-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pptx-to-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\pptx-to-pdf\\PPTXToPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\ProcessingProgress.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\psd-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\psd-to-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\psd-to-pdf\\PSDToPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\rasterize"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\rasterize\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\rasterize\\RasterizePDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\redact"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\redact\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\redact\\RedactPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\remove-annotations"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\remove-annotations\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\remove-annotations\\RemoveAnnotationsTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\remove-blank-pages"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\remove-blank-pages\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\remove-blank-pages\\RemoveBlankPagesTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\remove-metadata"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\remove-metadata\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\remove-metadata\\RemoveMetadataTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\remove-restrictions"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\remove-restrictions\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\remove-restrictions\\RemoveRestrictionsTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\repair"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\repair\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\repair\\RepairPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\reverse"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\reverse\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\reverse\\ReversePagesTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\rotate"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\rotate\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\rotate\\RotatePDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\rotate-custom"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\rotate-custom\\RotateCustomTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\rtf-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\rtf-to-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\rtf-to-pdf\\RTFToPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\sanitize"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\sanitize\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\sanitize\\SanitizePDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\sign"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\sign\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\sign\\SignatureExtractorModal.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\sign\\SignatureLibraryModal.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\sign\\SignPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\signature-ink-optimizer"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\signature-ink-optimizer\\SignatureInkOptimizerTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\smart-data-redactor"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\smart-data-redactor\\SmartDataRedactorTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\split"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\split\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\split\\SplitPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\stamps"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\stamps\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\stamps\\StampsTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\table-of-contents"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\table-of-contents\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\table-of-contents\\TableOfContentsTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\text-color"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\text-color\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\text-color\\TextColorTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\text-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\text-to-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\text-to-pdf\\TextToPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\timestamp"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\timestamp\\TimestampPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\ToolCard.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\ToolGrid.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\ToolPage.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\validate-signature"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\validate-signature\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\validate-signature\\ValidateSignatureTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\vector-extractor"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\vector-extractor\\PDFVectorExtractorTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\view-metadata"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\view-metadata\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\view-metadata\\ViewMetadataTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\watermark"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\watermark\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\watermark\\WatermarkTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\word-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\word-to-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\word-to-pdf\\WordToPDFTool.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\components\\tools\\xps-to-pdf"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\xps-to-pdf\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\tools\\xps-to-pdf\\XPSToPDFTool.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\workflow\\ToolNode.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\components\\workflow\\ToolSidebar.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\config"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\icons.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\site.ts"
+    },
+    {
+      "type": "dir",
+      "path": "src\\config\\tool-content"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\ar.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\cs.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\de.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\en.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\es.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\fr.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\he.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\hi.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\id.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\it.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\ja.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\ko.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\pl.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\pt.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\vi.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\zh-TW.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tool-content\\zh.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\tools.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\config\\workflow-templates.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\lib\\contexts\\ToolContext.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\lib\\i18n\\config.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\lib\\pdf\\config.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\types\\tool.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\studio\\StudioToolDrawerAllTools.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\studio\\StudioToolDrawerAppend.test.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\__tests__\\components\\tools"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\tools\\BookmarkTool.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\tools\\DeletePages.shortcut.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\tools\\DownloadButton.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\tools\\EditPDFTool.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\tools\\ExtractPages.shortcut.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\tools\\FileUploader.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\tools\\FormFillerTool.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\tools\\PDFMultiTool.shortcut.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\tools\\PDFReaderTool.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\tools\\ProcessingProgress.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\tools\\RotatePDF.shortcut.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\tools\\SplitPDF.shortcut.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\components\\workflow\\ToolSidebar.test.tsx"
+    },
+    {
+      "type": "dir",
+      "path": "src\\__tests__\\config"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\config\\messages-integrity.test.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\config\\tool-content-integrity.test.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\properties\\tool-components.property.test.tsx"
+    },
+    {
+      "type": "file",
+      "path": "src\\__tests__\\properties\\tools.property.test.ts"
+    }
+  ],
+  "wasmWrappers": [
+    {
+      "type": "dir",
+      "path": "src\\lib\\libreoffice"
+    },
+    {
+      "type": "file",
+      "path": "src\\lib\\libreoffice\\converter.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\lib\\libreoffice\\index.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\lib\\libreoffice\\shared-converter.ts"
+    },
+    {
+      "type": "file",
+      "path": "src\\lib\\pdf\\pymupdf-loader.ts"
+    }
+  ]
+}
