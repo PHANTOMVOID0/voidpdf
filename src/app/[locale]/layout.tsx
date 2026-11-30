@@ -7,6 +7,9 @@ import { Footer } from '@/components/layout/Footer';
 import VoidCosmicCanvas from '@/components/cosmic/VoidCosmicCanvas';
 import CosmicPortalProvider from '@/components/cosmic/CosmicPortalProvider';
 import { locales, type Locale } from '@/i18n/config';
+import { localeConfig } from '@/lib/i18n/config';
+import { fontVariablesFor } from '@/lib/fonts';
+import LocaleHtmlSync from '@/components/common/LocaleHtmlSync';
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -26,9 +29,11 @@ export default async function LocaleLayout({ children, params }: { children: Rea
 
   setRequestLocale(locale);
   const messages = await getMessages();
+  const direction = (localeConfig[locale as Locale]?.direction || 'ltr') as 'ltr' | 'rtl';
 
   return (
-    <>
+    <div lang={locale} dir={direction} className={`${fontVariablesFor(direction)} contents`}>
+        <LocaleHtmlSync locale={locale} dir={direction} />
         <NextIntlClientProvider messages={messages} locale={locale as any}>
           {/* The Grand Black Hole: one fixed, centered background for every page */}
           <VoidCosmicCanvas />
@@ -44,6 +49,6 @@ export default async function LocaleLayout({ children, params }: { children: Rea
             <Footer locale={locale as any} />
           </CosmicPortalProvider>
         </NextIntlClientProvider>
-    </>
+    </div>
   );
 }

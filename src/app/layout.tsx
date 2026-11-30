@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
-import { getLocale } from 'next-intl/server';
 import '@/app/globals.css';
 import { siteConfig } from '@/config/site';
 
@@ -19,21 +18,16 @@ export const metadata: Metadata = {
   },
 };
 
-// Root layout owns <html> and <body>; [locale]/layout.tsx supplies the providers.
-export default async function RootLayout({
+// Root layout owns <html> and <body>. It must NOT read the locale from next-intl
+// (getLocale() falls back to headers(), which breaks `output: 'export'`).
+// The real lang/dir are applied by [locale]/layout.tsx via <LocaleHtmlSync />.
+export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  let locale = 'en';
-  try {
-    locale = await getLocale();
-  } catch {
-    // fall back to default locale (e.g. on the bare "/" redirect page)
-  }
-
   return (
-    <html lang={locale} className={`dark ${inter.variable}`} suppressHydrationWarning>
+    <html lang="en" className={`dark ${inter.variable}`} suppressHydrationWarning>
       <body className="min-h-screen bg-transparent text-foreground antialiased overflow-x-hidden selection:bg-purple-500/30 selection:text-purple-200">
         {children}
       </body>
